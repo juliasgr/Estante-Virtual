@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estante Virtual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Estante Virtual</h1>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2>Adicionar Livro</h2>
+      <form id="livroForm">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="text" id="autor" placeholder="Autor" required>
+        <input type="number" id="ano" placeholder="Ano" required>
+        <input type="number" id="paginas" placeholder="Nº de Páginas" required>
+        <input type="text" id="genero" placeholder="Gênero" required>
+        <button type="submit">Adicionar</button>
+      </form>
+    </section>
+
+    <section id="filtros">
+      <h2>Filtrar Livros</h2>
+      <input type="text" id="filtroTitulo" placeholder="Filtrar por título">
+      <input type="text" id="filtroAutor" placeholder="Filtrar por autor">
+      <input type="number" id="filtroAno" placeholder="Filtrar por ano">
+      <input type="text" id="filtroGenero" placeholder="Filtrar por gênero">
+    </section>
+
+    <section id="tabela-section">
+      <h2>Livros Cadastrados</h2>
+      <table id="tabelaLivros">
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Ano</th>
+            <th>Páginas</th>
+            <th>Gênero</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Julia de Souza Seger - Para uso pessoal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
